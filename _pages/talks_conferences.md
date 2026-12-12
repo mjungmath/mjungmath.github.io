@@ -16,7 +16,7 @@ talks
 *   **Towards a Homology Theory for Infinite-Dimensional Hilbert Manifolds**\
     *August 2025 — Topology Seminar, University of Aberdeen*
 *   **Classification of Cohomotopy Sets for Non-Orientable Manifolds in Co-Degree 1**\
-    *November 2024 (poster) — Research Fair, Vrije Universiteit Amsterdam*
+    *November 2024 (poster) — Research Fair, Vrije Universiteit Amsterdam — [poster]({% link assets/files/research/poster-presentation-nmc-2023.pdf %})*
 *   **Cohomotopy Groups in Co-Degree One**\
     *September 2023 — Friday Fish, Utrecht University*
 *   **A Geometric Computation of Cohomotopy Sets in Co-Degree One**\
