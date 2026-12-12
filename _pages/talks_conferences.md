@@ -1,11 +1,11 @@
 ---
 layout: page
-title: talks and posters
+title: talks & conferences
 permalink: /talks-and-conferences/
 ---
 
-talks
------
+talks and posters
+-----------------
 
 *   **Realizability of Homology with Local Coefficients**\
     *July 2026 — Young Topologists Meeting 2026, University of Copenhagen*
