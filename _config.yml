@@ -24,10 +24,13 @@ minima:
       icon: orcid
       url: "https://orcid.org/0009-0005-7309-0507"
 
-# If you want to link only specific pages in your header, uncomment
-# this and add the path to the pages in order as they should show up
-#header_pages:
-# - about.md
+header_pages:
+  - _pages/about.md
+  - _pages/writings.md
+  - _pages/talks_conferences.md
+  - _pages/teaching.md
+  - _pages/nutshell.md
+  - _pages/sagemanifolds.md
 
 # Build settings
 # theme: seminar
