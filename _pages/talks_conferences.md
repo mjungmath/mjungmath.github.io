@@ -8,25 +8,25 @@ talks and posters
 -----------------
 
 *   **Realizability of Homology with Local Coefficients**\
-    July 2026 • *Young Topologists Meeting 2026*, University of Copenhagen
+    *Young Topologists Meeting 2026*, University of Copenhagen • July 2026
 *   **Realizability of Homology with Local Coefficients**\
-    June 2026 • *Friday Fish Seminar*, Utrecht University
+    *Friday Fish Seminar*, Utrecht University • June 2026
 *   **Realizability of Homology with Local Coefficients**\
-    April 2026 • *CTA2 Seminar*, Vrije Universiteit Amsterdam
+    *CTA2 Seminar*, Vrije Universiteit Amsterdam • April 2026
 *   **Towards a Homology Theory for Infinite-Dimensional Hilbert Manifolds**\
-    August 2025 • *Topology Seminar*, University of Aberdeen
+    *Topology Seminar*, University of Aberdeen • August 2025
 *   **Classification of Cohomotopy Sets for Non-Orientable Manifolds in Co-Degree 1**\
-    November 2024 (poster) • *Research Fair*, Vrije Universiteit Amsterdam • [poster]({% link assets/files/research/poster-presentation-nmc-2023.pdf %})
+    *Research Fair*, Vrije Universiteit Amsterdam • November 2024 (poster) • [poster]({% link assets/files/research/poster-presentation-nmc-2023.pdf %})
 *   **Cohomotopy Groups in Co-Degree One**\
-    September 2023 • *Friday Fish*, Utrecht University
+    *Friday Fish*, Utrecht University • September 2023
 *   **A Geometric Computation of Cohomotopy Sets in Co-Degree One**\
-    June 2023 • *Research Seminar*, Marburg University • [slides]({% link assets/files/research/geometric-computation-cohomotopy.pdf %})
+    *Research Seminar*, Marburg University • June 2023 • [slides]({% link assets/files/research/geometric-computation-cohomotopy.pdf %})
 *   **A Geometric Computation of Cohomotopy Sets in Co-Degree One**\
-    May 2023 • *Oberseminar Dynamical Systems*, Ruhr University Bochum • [slides]({% link assets/files/research/geometric-computation-cohomotopy.pdf %})
+    *Oberseminar Dynamical Systems*, Ruhr University Bochum • May 2023 • [slides]({% link assets/files/research/geometric-computation-cohomotopy.pdf %})
 *   **Classification of Cohomotopy Sets for Non-Orientable Manifolds in Co-Degree 1**\
-    April 2023 (poster) • Nederlands Mathematisch Congress 2023, Van der Valk Hotel, Utrecht • [poster]({% link assets/files/research/poster-presentation-nmc-2023.pdf %})
+    *Nederlands Mathematisch Congress 2023*, Van der Valk Hotel, Utrecht • April 2023 (poster) • [poster]({% link assets/files/research/poster-presentation-nmc-2023.pdf %})
 *   **Characteristic Classes in SageMath**\
-    October 2020 • *SageDays110*, online
+    *SageDays110*, online • October 2020
 
 
 conferences
@@ -52,7 +52,7 @@ conferences
     Nijmegen • August 28–September 01, 2023
 *   **Young Topologists Meeting 2023**\
     Lausanne • July 24–28, 2023
-*   **Nederlands Mathematisch Congress 2023**\
+*   ***Nederlands Mathematisch Congress 2023***\
     Utrecht • April 11–12, 2023
 *   **Spring school on algebraic topology and field theories**\
     Utrecht • May 16–20, 2022
