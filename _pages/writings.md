@@ -8,7 +8,7 @@ ongoing projects
 ----------------
 
 *   **Homology theory for infinite dimensional manifolds**\
-    *with [Thomas Rot](https://www.few.vu.nl/~trt800/), [Lauran Toussaint](https://sites.google.com/view/laurantoussaint/) and [Alberto Abbondandolo](https://math.ruhr-uni-bochum.de/fakultaet/arbeitsbereiche/analysis/symplectic-geometry-group/alberto-abbondandolo/)*
+    with [Thomas Rot](https://www.few.vu.nl/~trt800/), [Lauran Toussaint](https://sites.google.com/view/laurantoussaint/) and [Alberto Abbondandolo](https://math.ruhr-uni-bochum.de/fakultaet/arbeitsbereiche/analysis/symplectic-geometry-group/alberto-abbondandolo/)
 
 
 publications
