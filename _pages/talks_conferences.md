@@ -1,6 +1,6 @@
 ---
 layout: page
-title: talks & conferences
+title: talks and posters
 permalink: /talks-and-conferences/
 ---
 
